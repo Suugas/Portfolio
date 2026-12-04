@@ -9,6 +9,3 @@ Arborescence du projet :
 - js/main.js             : Interactions (menu mobile, parallaxe, filtres, modale, toast, envoi formulaire)
 - php/contact.php        : Traitement serveur du formulaire de contact
 
-Utilisation :
-- Ouvrez simplement index.html dans votre navigateur pour visualiser le site.
-- Pour activer l'envoi réel via php/contact.php, hébergez le dossier sur un serveur PHP (Apache/Nginx, XAMPP, WAMP, Laragon ou `php -S localhost:8000`).
