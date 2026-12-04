@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO // TO BE HERO X</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Polices Google Fonts géométriques et massives -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Configuration Tailwind -->
+    <script src="js/tailwind.config.js"></script>
+
+    <!-- Feuille de style personnalisée 2D Flat -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans antialiased selection:bg-heroPink selection:text-white">
+
+    <!-- ==================== NAVIGATION FIXE ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-inkBlack/90 backdrop-blur-md border-b-2 border-white/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo Géométrique X -->
+                <a href="#accueil" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-heroPink border-2 border-white flex items-center justify-center transform group-hover:rotate-12 transition-transform">
+                        <span class="font-display text-2xl text-white leading-none">X</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display text-lg tracking-wider text-white leading-none">Benjamin CORDONNIER</span>
+                        <span class="text-[11px] font-bold tracking-[0.2em] text-heroPink uppercase">ÉTUDIANT</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="#accueil" class="px-3 py-2 text-sm font-bold uppercase tracking-wider text-white hover:text-heroPink transition-colors">Accueil</a>
+                    <a href="#apropos" class="px-3 py-2 text-sm font-bold uppercase tracking-wider text-white hover:text-heroPink transition-colors">À propos</a>
+                    <a href="#competences" class="px-3 py-2 text-sm font-bold uppercase tracking-wider text-white hover:text-heroPink transition-colors">Compétences</a>
+                    <a href="#parcours" class="px-3 py-2 text-sm font-bold uppercase tracking-wider text-white hover:text-heroPink transition-colors">Parcours</a>
+                    <a href="#projets" class="px-3 py-2 text-sm font-bold uppercase tracking-wider text-white hover:text-heroPink transition-colors">Projets</a>
+                    <a href="#contact" class="ml-3 px-5 py-2.5 bg-crimsonRed text-white font-display text-xs uppercase tracking-widest border-2 border-white hover:bg-white hover:text-inkBlack transition-colors clip-btn">
+                        Contact
+                    </a>
+                </nav>
+
+                <!-- Bouton Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="md:hidden p-2.5 bg-heroPink border-2 border-white text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path id="menu-icon" stroke-linecap="square" stroke-linejoin="miter" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Déroulant -->
+        <div id="mobile-menu" class="hidden md:hidden bg-inkBlack border-b-4 border-heroPink px-4 pt-2 pb-6 space-y-2">
+            <a href="#accueil" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider text-white hover:bg-heroPink">01 // Accueil</a>
+            <a href="#apropos" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider text-white hover:bg-heroPink">02 // À propos</a>
+            <a href="#competences" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider text-white hover:bg-heroPink">03 // Compétences</a>
+            <a href="#parcours" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider text-white hover:bg-heroPink">04 // Parcours</a>
+            <a href="#projets" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider text-white hover:bg-heroPink">05 // Projets</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 font-display text-base uppercase tracking-wider bg-crimsonRed text-white mt-2">06 // Contact</a>
+        </div>
+    </header>
+
+    <!-- ==================== SECTION 1 : ACCUEIL (STYLE ILLUSTRATION ROSE) ==================== -->
+    <section id="accueil" class="relative min-h-screen w-full hero-rays flex flex-col justify-between pt-20 overflow-hidden select-none">
+
+        <!-- Grand "X" massif en arrière-plan -->
+        <div id="parallax-x" class="absolute inset-0 flex items-center justify-center pointer-events-none z-0 overflow-hidden">
+            <span class="font-display text-[65vw] sm:text-[52vw] leading-none text-white/25 transform -rotate-6">X</span>
+        </div>
+
+        <!-- Héros volants minimalistes en arrière-plan -->
+        <svg class="hidden sm:block absolute top-28 left-10 w-36 h-24 opacity-25 pointer-events-none z-0" viewBox="0 0 200 120" fill="#3D1122">
+            <polygon points="10,20 70,55 120,40 160,65 110,80 55,65" />
+            <circle cx="135" cy="45" r="8" />
+        </svg>
+        <svg class="hidden sm:block absolute top-36 right-12 w-36 h-24 opacity-25 pointer-events-none z-0 transform scale-x-[-1]" viewBox="0 0 200 120" fill="#3D1122">
+            <polygon points="10,20 70,55 120,40 160,65 110,80 55,65" />
+            <circle cx="135" cy="45" r="8" />
+        </svg>
+
+        <!-- Conteneur Principal Hero (Silhouette + Typographie massive) -->
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex-1 flex flex-col items-center justify-center text-center my-auto py-8">
+
+            <!-- Badge supérieur style générique -->
+            <div class="inline-flex items-center gap-2 bg-heroDark text-white px-4 py-1.5 mb-4 border-2 border-white shadow-2d-black">
+                <span class="w-2.5 h-2.5 bg-heroPink inline-block"></span>
+                <span class="font-display text-xs sm:text-sm tracking-[0.25em] uppercase">OPENING THEME // ÉTUDIANT DÉVELOPPEUR</span>
+            </div>
+
+            <!-- Silhouette SVG Centrale du Héros X -->
+            <div id="parallax-hero" class="relative w-64 sm:w-80 md:w-96 h-64 sm:h-72 md:h-80 -mb-14 sm:-mb-16 z-10 pointer-events-none">
+                <svg viewBox="0 0 400 360" class="w-full h-full drop-shadow-[0_10px_0_rgba(61,17,34,0.3)]" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="20,360 65,245 140,215 125,190 165,205 235,205 275,190 260,215 335,245 385,360" fill="#3D1122"/>
+                    <polygon points="135,220 110,180 155,198" fill="#3D1122"/>
+                    <polygon points="265,220 290,180 245,198" fill="#3D1122"/>
+                    <polygon points="145,175 130,115 152,75 185,55 225,58 262,88 272,122 252,175 225,212 175,212" fill="#3D1122"/>
+                    <polygon points="148,132 136,108 156,78 188,60 222,63 258,92 264,125 248,142 252,110 230,104 205,82 196,95 192,74 176,75 174,94 160,88 150,108" fill="#FFFFFF"/>
+                    <polygon points="154,122 246,122 238,185 202,204 166,185" fill="#3D1122" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+                    <polygon points="156,126 196,128 193,152 162,150" fill="#FFFFFF"/>
+                    <polygon points="204,128 244,126 238,150 207,152" fill="#FFFFFF"/>
+                    <rect x="195" y="130" width="10" height="5" fill="#FFFFFF"/>
+                    <polygon points="199,154 195,168 203,166" fill="#FFFFFF"/>
+                </svg>
+            </div>
+
+            <!-- Titre Massif façon affiche "TO BE HERO X" -->
+            <div class="relative z-20 w-full max-w-5xl">
+                <h1 class="font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl text-white uppercase leading-[0.88] tracking-tight drop-shadow-[6px_6px_0px_#3D1122]">
+                    PORTFOLIO<br>
+                    <span class="inline-flex items-center justify-center flex-wrap gap-x-4">
+                        <span>Benjamin</span>
+                        <span class="bg-white text-heroDark px-4 sm:px-6 py-1 inline-block transform -rotate-3 border-4 border-heroDark shadow-[6px_6px_0px_#3D1122]">X</span>
+                    </span>
+                </h1>
+
+                <p class="mt-5 max-w-2xl mx-auto text-base sm:text-xl font-bold text-heroDark bg-white/95 px-5 py-3 border-2 border-heroDark shadow-2d-black">
+                    Étudiant en BUT Informatique, actuellement en 2e année
+                </p>
+
+                <!-- Boutons d'action -->
+                <div class="mt-7 flex flex-wrap items-center justify-center gap-4">
+                    <a href="#projets" class="px-8 py-4 bg-heroDark text-white font-display text-sm sm:text-base uppercase tracking-widest border-2 border-white shadow-2d-white hover:bg-crimsonRed transition-colors clip-btn">
+                        Explorer mes projets &rarr;
+                    </a>
+                    <a href="#apropos" class="px-8 py-4 bg-white text-heroDark font-display text-sm sm:text-base uppercase tracking-widest border-2 border-heroDark shadow-2d-black hover:bg-heroSkyline transition-colors clip-btn">
+                        Découvrir mon profil
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skyline Urbaine en SVG au bas du Hero -->
+        <div id="parallax-skyline" class="relative z-20 w-full leading-none pointer-events-none mt-4">
+            <svg viewBox="0 0 1440 240" class="w-full h-32 sm:h-48 md:h-60 preserve-3d" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <g fill="#FFD1E3">
+                    <rect x="40" y="130" width="55" height="110"/>
+                    <rect x="210" y="110" width="75" height="130"/>
+                    <polygon points="210,110 247,85 285,110"/>
+                    <rect x="420" y="140" width="90" height="100"/>
+                    <rect x="640" y="105" width="65" height="135"/>
+                    <rect x="860" y="125" width="85" height="115"/>
+                    <rect x="1080" y="95" width="70" height="145"/>
+                    <rect x="1310" y="120" width="80" height="120"/>
+                </g>
+
+                <g fill="#FFF5F9">
+                    <polygon points="0,150 65,135 65,240 0,240"/>
+                    <rect x="115" y="115" width="52" height="125"/>
+                    <rect x="124" y="88" width="34" height="27"/>
+                    <rect x="133" y="65" width="16" height="23"/>
+                    <polygon points="139,12 143,12 145,65 137,65"/>
+                    <rect x="180" y="155" width="68" height="85"/>
+                    <polygon points="230,155 238,132 246,155"/>
+                    <rect x="285" y="175" width="95" height="65"/>
+                    <rect x="305" y="162" width="45" height="13"/>
+                    <rect x="515" y="185" width="22" height="55"/>
+                    <polygon points="524,140 528,140 531,185 521,185"/>
+                    <polygon points="680,240 680,195 705,175 725,195 725,240"/>
+                    <rect x="765" y="170" width="110" height="70"/>
+                    <rect x="785" y="155" width="65" height="15"/>
+                    <polygon points="920,240 920,185 945,168 975,168 995,185 995,240"/>
+                    <rect x="1145" y="125" width="46" height="115"/>
+                    <rect x="1154" y="95" width="28" height="30"/>
+                    <rect x="1162" y="72" width="12" height="23"/>
+                    <polygon points="1166,22 1170,22 1172,72 1164,72"/>
+                    <rect x="1065" y="172" width="55" height="68"/>
+                    <polygon points="1072,172 1076,142 1082,172"/>
+                    <polygon points="1235,240 1235,145 1265,130 1290,150 1290,240"/>
+                    <polygon points="1340,240 1340,155 1375,145 1410,165 1440,150 1440,240"/>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 2 : À PROPOS ==================== -->
+    <section id="apropos" class="relative py-20 sm:py-28 bg-white text-inkBlack border-t-4 border-inkBlack overflow-hidden">
+        <div class="absolute -right-10 top-10 font-display text-[140px] sm:text-[220px] leading-none text-stroke-dark pointer-events-none select-none">
+            HERO
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="reveal mb-14">
+                <span class="inline-block bg-heroPink text-white font-display text-xs uppercase tracking-[0.25em] px-3 py-1 border-2 border-inkBlack shadow-[4px_4px_0px_#0B0B0E]">
+                    01 // IDENTITÉ
+                </span>
+                <h2 class="mt-3 font-display text-4xl sm:text-6xl uppercase tracking-tight text-inkBlack">
+                    À PROPOS DE <span class="text-crimsonRed underline decoration-4 underline-offset-8">MOI</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="reveal lg:col-span-5">
+                    <div class="bg-inkBlack p-6 sm:p-8 border-4 border-inkBlack shadow-2d-pink clip-angle-card relative">
+                        <div class="bg-crimsonRed border-2 border-white p-6 flex flex-col items-center justify-center relative overflow-hidden">
+                            <span class="absolute font-display text-[180px] text-inkBlack/30 select-none">X</span>
+                            <svg viewBox="0 0 220 220" class="w-48 h-48 relative z-10">
+                                <rect x="20" y="20" width="180" height="180" fill="#0B0B0E" stroke="#FFFFFF" stroke-width="4"/>
+                                <polygon points="45,200 65,145 155,145 175,200" fill="#FF4D8D"/>
+                                <polygon points="82,65 138,65 134,125 110,140 86,125" fill="#FFFFFF"/>
+                                <polygon points="76,78 85,45 115,38 145,52 146,82 132,64 95,62" fill="#0B0B0E"/>
+                                <rect x="85" y="85" width="22" height="12" fill="#0B0B0E"/>
+                                <rect x="113" y="85" width="22" height="12" fill="#0B0B0E"/>
+                                <line x1="107" y1="89" x2="113" y2="89" stroke="#0B0B0E" stroke-width="3"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal lg:col-span-7 space-y-6">
+                    <div class="bg-heroSkyline/60 border-4 border-inkBlack p-6 sm:p-8 shadow-2d-black">
+                        <h3 class="font-display text-2xl sm:text-3xl uppercase text-inkBlack mb-4">
+                            Passionné par le jeu vidéo et par la création d'interface interactive et ergonomique
+                        </h3>
+                        <p class="text-base sm:text-lg text-inkBlack/90 leading-relaxed mb-4">
+                            Actuellement étudiant en <strong>BUT informatique</strong>, passionné depuis tout petit par le jeu vidéo, et plus récement par la création d'application et de site web à la fois pratique que agréable pour les yeux.
+                        </p>
+                        <p class="text-base sm:text-lg text-inkBlack/90 leading-relaxed">
+                            À la recherche d'un <strong>stage</strong>, je suis prêt à relever de nouveaux défis techniques au sein d'une équipe ambitieuse.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="bg-inkBlack text-white p-4 sm:p-5 border-2 border-inkBlack shadow-2d-red text-center">
+                            <div class="font-display text-3xl sm:text-4xl text-heroPink">8+</div>
+                            <div class="mt-1 text-xs sm:text-sm font-bold uppercase tracking-wider">Projets réalisés</div>
+                        </div>
+                        <div class="bg-crimsonRed text-white p-4 sm:p-5 border-2 border-inkBlack shadow-2d-black text-center">
+                            <div class="font-display text-3xl sm:text-4xl text-white">99%</div>
+                            <div class="mt-1 text-xs sm:text-sm font-bold uppercase tracking-wider">Sérieux</div>
+                        </div>
+                        <div class="bg-crimsonRed text-white p-4 sm:p-5 border-2 border-inkBlack shadow-2d-black text-center">
+                            <div class="font-display text-3xl sm:text-4xl text-white">100%</div>
+                            <div class="mt-1 text-xs sm:text-sm font-bold uppercase tracking-wider">Impliation</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <div class="pt-2">
+                            <a href="assets/CV_Benjamin_Cordonnier.pdf"
+                               download="CV_Benjamin_Cordonnier.pdf"
+                               onclick="showToast('Téléchargement de ton CV lancé !')"
+                               class="inline-flex items-center gap-3 px-6 py-3.5 bg-inkBlack text-white font-display text-sm uppercase tracking-widest border-2 border-inkBlack shadow-2d-pink hover:bg-heroPink hover:text-inkBlack transition-colors clip-btn">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="square" stroke-width="2.5" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/>
+                                </svg>
+                                Télécharger mon CV (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 3 : COMPÉTENCES ==================== -->
+    <section id="competences" class="relative py-20 sm:py-28 bg-inkBlack text-white border-t-4 border-heroPink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal mb-14 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="inline-block bg-crimsonRed text-white font-display text-xs uppercase tracking-[0.25em] px-3 py-1 border-2 border-white">
+                        02 // ARSENAL TECHNIQUE
+                    </span>
+                    <h2 class="mt-3 font-display text-4xl sm:text-6xl uppercase tracking-tight text-white">
+                        MES <span class="text-heroPink">COMPÉTENCES</span>
+                    </h2>
+                </div>
+                <p class="text-white/75 max-w-md text-sm sm:text-base font-medium">
+                    Un ensemble d'outils et de langages maîtrisés au fil de ma formation universitaire et de mes projets personnels.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Catégorie 1 : Language de description -->
+                <div class="reveal bg-white text-inkBlack p-6 sm:p-8 border-4 border-white shadow-2d-pink clip-angle-card">
+                    <div class="flex items-center justify-between border-b-4 border-inkBlack pb-4 mb-6">
+                        <h3 class="font-display text-2xl uppercase">Language de description</h3>
+                        <span class="bg-heroPink text-white font-display text-sm px-2.5 py-1 border-2 border-inkBlack">01</span>
+                    </div>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>HTML</span>
+                                <span class="font-display text-crimsonRed">65%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-heroPink" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>CSS</span>
+                                <span class="font-display text-crimsonRed">55%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-heroPink" style="width: 55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Catégorie 2 : Language de prog -->
+                <div class="reveal bg-white text-inkBlack p-6 sm:p-8 border-4 border-white shadow-2d-red clip-angle-card">
+                    <div class="flex items-center justify-between border-b-4 border-inkBlack pb-4 mb-6">
+                        <h3 class="font-display text-2xl uppercase">Langage de programation</h3>
+                        <span class="bg-crimsonRed text-white font-display text-sm px-2.5 py-1 border-2 border-inkBlack">02</span>
+                    </div>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>RUST</span>
+                                <span class="font-display text-crimsonRed">60%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>PHP</span>
+                                <span class="font-display text-crimsonRed">70%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>JAVA</span>
+                                <span class="font-display text-crimsonRed">90%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>JavaScript</span>
+                                <span class="font-display text-crimsonRed">75%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>PL/SQL</span>
+                                <span class="font-display text-crimsonRed">65%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-bold text-sm uppercase mb-1.5">
+                                <span>Python</span>
+                                <span class="font-display text-crimsonRed">60%</span>
+                            </div>
+                            <div class="w-full h-4 bg-inkBlack/15 border-2 border-inkBlack">
+                                <div class="h-full bg-crimsonRed" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Catégorie 3 : Outils & Design -->
+                <div class="reveal bg-white text-inkBlack p-6 sm:p-8 border-4 border-white shadow-2d-pink clip-angle-card">
+                    <div class="flex items-center justify-between border-b-4 border-inkBlack pb-4 mb-6">
+                        <h3 class="font-display text-2xl uppercase">OUTILS &amp; DESIGN</h3>
+                        <span class="bg-inkBlack text-white font-display text-sm px-2.5 py-1 border-2 border-inkBlack">03</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-2 bg-inkBlack text-white font-bold text-xs uppercase border-2 border-inkBlack">Git &amp; GitHub</span>
+                        <span class="px-3 py-2 bg-heroSkyline text-inkBlack font-bold text-xs uppercase border-2 border-inkBlack">Docker</span>
+                        <span class="px-3 py-2 bg-heroSkyline text-inkBlack font-bold text-xs uppercase border-2 border-inkBlack">Bibliothèque office</span>
+                        <span class="px-3 py-2 bg-heroSkyline text-inkBlack font-bold text-xs uppercase border-2 border-inkBlack">Davinci Resolve</span>
+                        <span class="px-3 py-2 bg-heroSkyline text-inkBlack font-bold text-xs uppercase border-2 border-inkBlack">Blender</span>
+                        <span class="px-3 py-2 bg-heroSkyline text-inkBlack font-bold text-xs uppercase border-2 border-inkBlack">Photoshop</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 4 : PARCOURS & FORMATION ==================== -->
+    <section id="parcours" class="relative py-20 sm:py-28 bg-white text-inkBlack border-t-4 border-inkBlack">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal mb-16 text-center">
+                <span class="inline-block bg-inkBlack text-white font-display text-xs uppercase tracking-[0.25em] px-3 py-1 border-2 border-inkBlack">
+                    03 // CHRONOLOGIE
+                </span>
+                <h2 class="mt-3 font-display text-4xl sm:text-6xl uppercase tracking-tight text-inkBlack">
+                    MON <span class="text-heroPink">PARCOURS</span>
+                </h2>
+            </div>
+
+            <div class="relative border-l-4 border-inkBlack ml-4 sm:ml-8 space-y-12">
+                <!-- Étape 1 -->
+                <div class="reveal relative pl-8 sm:pl-12">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-heroPink border-4 border-inkBlack transform rotate-45"></div>
+                    <div class="bg-white border-4 border-inkBlack p-6 shadow-2d-black">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="bg-inkBlack text-white font-display text-xs px-3 py-1 uppercase tracking-wider">2025 — PRÉSENT</span>
+                            <span class="text-xs font-bold uppercase text-crimsonRed tracking-widest">BUT</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl uppercase text-inkBlack">BUT Informatique / Licence Développement Web</h3>
+                        <p class="text-sm font-bold text-inkBlack/70 mb-3">IUT Nancy Charlemagne — En cours</p>
+                        <p class="text-sm sm:text-base text-inkBlack/90">
+                            Prépare à la conception, au développement et à l'administration de systèmes et logiciels.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="reveal relative pl-8 sm:pl-12">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-crimsonRed border-4 border-inkBlack transform rotate-45"></div>
+                    <div class="bg-heroSkyline/50 border-4 border-inkBlack p-6 shadow-2d-black">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="bg-crimsonRed text-white font-display text-xs px-3 py-1 uppercase tracking-wider">2024 — 2025</span>
+                            <span class="text-xs font-bold uppercase text-inkBlack tracking-widest">DEC préuniversitaire</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl uppercase text-inkBlack">1ère année dans le programme Sciences, informatique et mathématique</h3>
+                        <p class="text-sm font-bold text-inkBlack/70 mb-3">Cégep de Lévis (CANADA) — Abandonné</p>
+                        <p class="text-sm sm:text-base text-inkBlack/90">
+                            Explorer les disciplines scientifiques et informatiques de façon intégrée.<br>
+                            Acquérir des compétences en programmation et en résolution de problèmes.<br>
+                            Développer une pensée critique face aux découvertes scientifiques et à leurs impacts sur la société.<br>
+                            Approfondir ses connaissances en mathématiques, physique, chimie et biologie.<br>
+                            Travailler avec des outils technologiques et informatiques.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="reveal relative pl-8 sm:pl-12">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-white border-4 border-inkBlack transform rotate-45"></div>
+                    <div class="bg-white border-4 border-inkBlack p-6 shadow-2d-black">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="bg-inkBlack text-white font-display text-xs px-3 py-1 uppercase tracking-wider">2024 — 2025</span>
+                            <span class="text-xs font-bold uppercase text-heroPink tracking-widest">CPGE</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl uppercase text-inkBlack">1ère année de CPGE TSI</h3>
+                        <p class="text-sm font-bold text-inkBlack/70 mb-3">Lycée Louis Vincent — Abandoné</p>
+                        <p class="text-sm sm:text-base text-inkBlack/90">
+                            Apprentissage solides dans les disciplines scientifiques et technologiques, assorties d'un bon niveau en expression écrite et en langues vivantes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="reveal relative pl-8 sm:pl-12">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-white border-4 border-inkBlack transform rotate-45"></div>
+                    <div class="bg-white border-4 border-inkBlack p-6 shadow-2d-black">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="bg-inkBlack text-white font-display text-xs px-3 py-1 uppercase tracking-wider">2020 — 2023</span>
+                            <span class="text-xs font-bold uppercase text-heroPink tracking-widest">DIPLÔME</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl uppercase text-inkBlack">Baccalauréat Technique STI2D — Spécialité SIN</h3>
+                        <p class="text-sm font-bold text-inkBlack/70 mb-3">Lycée Louis Vincent — Mention Bien</p>
+                        <p class="text-sm sm:text-base text-inkBlack/90">
+                            Apprentissage du fonctionnent des systèmes techniques et de l'intégration des enjeux écologiques et énergétiques.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 5 : PROJETS ==================== -->
+    <section id="projets" class="relative py-20 sm:py-28 bg-inkBlack text-white border-t-4 border-crimsonRed">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+                <div>
+                    <span class="inline-block bg-heroPink text-white font-display text-xs uppercase tracking-[0.25em] px-3 py-1 border-2 border-white">
+                        04 // RÉALISATIONS
+                    </span>
+                    <h2 class="mt-3 font-display text-4xl sm:text-6xl uppercase tracking-tight text-white">
+                        MES <span class="text-crimsonRed">PROJETS</span>
+                    </h2>
+                </div>
+            </div>
+
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Projet 1 -->
+                <article data-category="web" class="project-card reveal bg-white text-inkBlack border-4 border-white shadow-2d-pink flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="h-52 bg-heroPink border-b-4 border-inkBlack relative overflow-hidden flex items-center justify-center p-6">
+                            <img src="images/genshinimpact_guide_geniusinvokation_header.webp" width="500px">
+                            <span class="absolute top-3 right-3 bg-inkBlack text-white font-display text-xs px-2.5 py-1 border border-white">JEU 2D</span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl uppercase text-inkBlack mb-2">Jeu TCG Genshin Impact</h3>
+                            <p class="text-sm sm:text-base text-inkBlack/80 mb-4">
+                                Application Java de jeu de carte joueur contre joueur reproduisant le mode de jeu TCG du jeu Genshin Impact. Il dispose d'un mode de jeu local et à distance.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">Java</span>
+                                <span class="px-2.5 py-1 bg-heroSkyline text-inkBlack border border-inkBlack text-xs font-bold uppercase">Game Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t-2 border-inkBlack/10">
+                        <a href="https://github.com/Suugas/TCG_Genshin" target="_blank" rel="noopener noreferrer">
+                            <button class="px-4 py-2 bg-crimsonRed text-white font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-inkBlack transition-colors">
+                                Voir le projet
+                            </button>
+                        </a>
+                        <span class="font-display text-sm text-inkBlack/40">#01</span>
+                    </div>
+                </article>
+
+                <!-- Projet 2 -->
+                <article data-category="game" class="project-card reveal bg-white text-inkBlack border-4 border-white shadow-2d-red flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="h-52 bg-crimsonRed border-b-4 border-inkBlack relative overflow-hidden flex items-center justify-center p-6">
+                            <img src="images/Illustration_menuGenerator.png" width="500px">
+                            <span class="absolute top-3 right-3 bg-inkBlack text-white font-display text-xs px-2.5 py-1 border border-white">LOGICIEL</span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl uppercase text-inkBlack mb-2">Générateur de menu pour la semaine</h3>
+                            <p class="text-sm sm:text-base text-inkBlack/80 mb-4">
+                                Voici un projet d'application capable de remplir automatiquement votre menu de la semaine avec un répertoire de recettes choisies par vos soins.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">Rust</span>
+                                <span class="px-2.5 py-1 bg-heroSkyline text-inkBlack border border-inkBlack text-xs font-bold uppercase">logiciel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t-2 border-inkBlack/10">
+                        <a href="https://github.com/Suugas/MenuGenerator" target="_blank" rel="noopener noreferrer">
+                            <button class="px-4 py-2 bg-crimsonRed text-white font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-inkBlack transition-colors">
+                                Voir le projet
+                            </button>
+                        </a>
+                        <span class="font-display text-sm text-inkBlack/40">#02</span>
+                    </div>
+                </article>
+
+                <!-- Projet 3 -->
+                <article data-category="web" class="project-card reveal bg-white text-inkBlack border-4 border-white shadow-2d-pink flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="h-52 bg-inkBlack border-b-4 border-inkBlack relative overflow-hidden flex items-center justify-center p-6">
+                            <img
+                              src="images/pool34_perspective.png"
+                              onmouseover="this.src='images/pool34_scroll_perspective.gif'"
+                              onmouseout="this.src='images/pool34_perspective.png'"
+                              alt="Animation au survol"
+                            />
+                            <span class="absolute top-3 right-3 bg-heroPink text-white font-display text-xs px-2.5 py-1 border border-white">WEB APP</span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl uppercase text-inkBlack mb-2">Application Web sécurisé Pool34</h3>
+                            <p class="text-sm sm:text-base text-inkBlack/80 mb-4">
+                                L'objectif du projet est de pouvoir poster et noter des messages et images sur un mur commun entre plusieurs utilisateurs. Les utilisateurs ont également la possibilité de se suivrent entre eux afin de voir les messages postés par les personnes qu'ils suivent.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">Php</span>
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">PL/SQL</span>
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">html/css</span>
+                                <span class="px-2.5 py-1 bg-heroSkyline text-inkBlack border border-inkBlack text-xs font-bold uppercase">Application Web</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t-2 border-inkBlack/10">
+                        <a href="https://github.com/Suugas/SAE-Dev_application_web" target="_blank" rel="noopener noreferrer">
+                            <button class="px-4 py-2 bg-crimsonRed text-white font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-inkBlack transition-colors">
+                                Voir le projet
+                            </button>
+                        </a>
+                        <span class="font-display text-sm text-inkBlack/40">#03</span>
+                    </div>
+                </article>
+
+                <!-- Projet 4 -->
+                <article data-category="design" class="project-card reveal bg-white text-inkBlack border-4 border-white shadow-2d-red flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="h-52 bg-heroSkyline border-b-4 border-inkBlack relative overflow-hidden flex items-center justify-center p-6">
+                            <svg viewBox="0 0 300 150" class="w-full h-full transform group-hover:scale-105 transition-transform duration-300">
+                                <rect x="30" y="20" width="105" height="110" fill="#FF4D8D" stroke="#0B0B0E" stroke-width="4"/>
+                                <rect x="165" y="20" width="105" height="50" fill="#0B0B0E"/>
+                                <rect x="165" y="80" width="105" height="50" fill="#D90429" stroke="#0B0B0E" stroke-width="4"/>
+                                <text x="82" y="88" font-family="sans-serif" font-weight="900" font-size="38" fill="#FFFFFF" text-anchor="middle">UI</text>
+                            </svg>
+                            <span class="absolute top-3 right-3 bg-inkBlack text-white font-display text-xs px-2.5 py-1 border border-white">DESIGN</span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl uppercase text-inkBlack mb-2">Design System Neo-Brutaliste 2D</h3>
+                            <p class="text-sm sm:text-base text-inkBlack/80 mb-4">
+                                Bibliothèque de composants UI/UX conçue sur Figma puis intégrée en CSS pur, inspirée de l'animation japonaise contemporaine et des affiches graphiques.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">Figma</span>
+                                <span class="px-2.5 py-1 bg-inkBlack text-white text-xs font-bold uppercase">CSS Grid</span>
+                                <span class="px-2.5 py-1 bg-heroSkyline text-inkBlack border border-inkBlack text-xs font-bold uppercase">SVG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t-2 border-inkBlack/10">
+                        <button onclick="openProjectModal(3)" class="px-4 py-2 bg-crimsonRed text-white font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-inkBlack transition-colors">
+                            Voir les détails +
+                        </button>
+                        <span class="font-display text-sm text-inkBlack/40">#04</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6 : CONTACT ==================== -->
+    <section id="contact" class="relative py-24 sm:py-32 bg-crimsonRed text-white border-t-4 border-white overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none overflow-hidden">
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-inkBlack transform rotate-12"></div>
+            <div class="absolute -top-20 -right-20 w-80 h-80 bg-inkBlack/40 transform -rotate-12"></div>
+            <span class="absolute right-8 bottom-4 font-display text-[220px] leading-none text-inkBlack/30 select-none">X</span>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="reveal lg:col-span-5 space-y-6">
+                    <span class="inline-block bg-inkBlack text-white font-display text-xs uppercase tracking-[0.25em] px-3 py-1 border-2 border-white">
+                        05 // CONTACT
+                    </span>
+                    <p class="text-base sm:text-lg font-medium text-white/95 bg-inkBlack/80 p-5 border-2 border-white">
+                        Une opportunité de stage, d'alternance ou un projet web à réaliser ? Envoyez-moi un message directement via ce formulaire.
+                    </p>
+
+                    <div class="space-y-3 pt-2">
+                        <a href="mailto:cordonnier.benjamin57@gmail.com" class="flex items-center gap-4 bg-white text-inkBlack p-4 border-2 border-inkBlack shadow-2d-black hover:bg-heroPink hover:text-white transition-colors">
+                            <span class="font-display text-lg">@</span>
+                            <span class="font-bold text-sm sm:text-base">cordonnier.benjamin57@gmail.com</span>
+                        </a>
+                        <a href="https://github.com/Suugas" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-inkBlack text-white p-4 border-2 border-white shadow-2d-white hover:bg-white hover:text-inkBlack transition-colors">
+                            <span class="font-display text-lg">GH</span>
+                            <span class="font-bold text-sm sm:text-base">github.com/Suugas</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/benjamin-cordonnier-63a78a332/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-inkBlack text-white p-4 border-2 border-white shadow-2d-white hover:bg-white hover:text-inkBlack transition-colors">
+                            <span class="font-display text-lg">IN</span>
+                            <span class="font-bold text-sm sm:text-base">linkedin.com/in/benjamin-cordonnier-63a78a332</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="reveal lg:col-span-7">
+                    <div class="reveal lg:col-span-5">
+                        <div class="bg-inkBlack p-6 sm:p-8 border-4 border-inkBlack shadow-2d-pink clip-angle-card relative">
+                            <div class="bg-crimsonRed border-2 border-white p-6 flex flex-col items-center justify-center relative overflow-hidden">
+                                <span class="absolute font-display text-[180px] text-inkBlack/30 select-none">X</span>
+                                <svg viewBox="0 0 220 220" class="w-48 h-48 relative z-10">
+                                    <rect x="20" y="20" width="180" height="180" fill="#0B0B0E" stroke="#FFFFFF" stroke-width="4"/>
+                                    <polygon points="45,200 65,145 155,145 175,200" fill="#FF4D8D"/>
+                                    <polygon points="82,65 138,65 134,125 110,140 86,125" fill="#FFFFFF"/>
+                                    <polygon points="76,78 85,45 115,38 145,52 146,82 132,64 95,62" fill="#0B0B0E"/>
+                                    <rect x="85" y="85" width="22" height="12" fill="#0B0B0E"/>
+                                    <rect x="113" y="85" width="22" height="12" fill="#0B0B0E"/>
+                                    <line x1="107" y1="89" x2="113" y2="89" stroke="#0B0B0E" stroke-width="3"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-inkBlack text-white border-t-4 border-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="w-8 h-8 bg-heroPink text-white font-display flex items-center justify-center border border-white">X</span>
+                <span class="font-display text-sm tracking-wider uppercase">PORTFOLIO ÉTUDIANT // TO BE HERO X STYLE</span>
+            </div>
+            <p class="text-xs sm:text-sm text-white/70 font-medium text-center sm:text-right">
+                &copy; <span id="current-year"></span> — Conçu et développé avec passion. Tous droits réservés.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALE DÉTAILS PROJET ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-inkBlack/85 backdrop-blur-sm p-4">
+        <div class="bg-white text-inkBlack max-w-2xl w-full border-4 border-white shadow-[10px_10px_0px_#FF4D8D] p-6 sm:p-8 relative clip-angle-card">
+            <button onclick="closeProjectModal()" aria-label="Fermer" class="absolute top-4 right-4 w-10 h-10 bg-crimsonRed text-white font-display text-xl border-2 border-inkBlack hover:bg-inkBlack transition-colors">
+                &times;
+            </button>
+            <span id="modal-tag" class="inline-block bg-heroPink text-white font-display text-xs uppercase px-3 py-1 border-2 border-inkBlack mb-3">CATÉGORIE</span>
+            <h3 id="modal-title" class="font-display text-2xl sm:text-3xl uppercase text-inkBlack mb-4">Titre du Projet</h3>
+            <p id="modal-desc" class="text-base text-inkBlack/90 leading-relaxed mb-6">Description détaillée du projet.</p>
+
+            <div class="mb-6">
+                <h4 class="font-display text-xs uppercase tracking-wider text-inkBlack/70 mb-2">Technologies utilisées :</h4>
+                <div id="modal-techs" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-4 border-t-2 border-inkBlack/15">
+                <a id="modal-demo" href="#projets" onclick="closeProjectModal(); showToast('Ouverture de la démo en direct !')" class="px-5 py-2.5 bg-inkBlack text-white font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-heroPink hover:text-inkBlack transition-colors">
+                    Voir la démo &rarr;
+                </a>
+                <a id="modal-code" href="https://github.com" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white text-inkBlack font-display text-xs uppercase tracking-wider border-2 border-inkBlack hover:bg-heroSkyline transition-colors">
+                    Code Source (GitHub)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NOTIFICATION TOAST ==================== -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-inkBlack text-white border-4 border-heroPink px-5 py-3.5 shadow-2d-black flex items-center gap-3">
+        <span class="w-3 h-3 bg-heroPink inline-block"></span>
+        <span id="toast-text" class="font-bold text-sm">Notification</span>
+    </div>
+
+    <!-- ==================== SCRIPTS JS ==================== -->
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

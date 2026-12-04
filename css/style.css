@@ -1,0 +1,98 @@
+/* =====================================================
+   STYLES GRAPHIQUES 2D FLAT & DÉCOUPES ANGULAIRES
+   ===================================================== */
+
+body {
+    background-color: #0B0B0E;
+    color: #FFFFFF;
+    overflow-x: hidden;
+}
+
+/* Rayons lumineux diagonaux inspirés de l'affiche rose */
+.hero-rays {
+    background:
+        repeating-linear-gradient(
+            -28deg,
+            rgba(255, 255, 255, 0.08) 0px,
+            rgba(255, 255, 255, 0.08) 45px,
+            transparent 45px,
+            transparent 95px
+        ),
+        linear-gradient(180deg, #FF4286 0%, #FF6FA3 55%, #FF94BC 100%);
+}
+
+/* Ombres portées nettes style comics / vectoriel 2D */
+.shadow-2d-black {
+    box-shadow: 6px 6px 0px #0B0B0E;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.shadow-2d-black:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0px #0B0B0E;
+}
+
+.shadow-2d-white {
+    box-shadow: 6px 6px 0px #FFFFFF;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.shadow-2d-white:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0px #FFFFFF;
+}
+
+.shadow-2d-pink {
+    box-shadow: 6px 6px 0px #FF4D8D;
+}
+
+.shadow-2d-red {
+    box-shadow: 6px 6px 0px #D90429;
+}
+
+/* Découpes angulaires (clip-path) */
+.clip-angle-card {
+    clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 28px 100%, 0 calc(100% - 28px));
+}
+
+.clip-btn {
+    clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.clip-section-red {
+    clip-path: polygon(0 4vw, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Texte contouré géant en arrière-plan */
+.text-stroke-white {
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.25);
+    color: transparent;
+}
+.text-stroke-dark {
+    -webkit-text-stroke: 2px rgba(11, 11, 14, 0.15);
+    color: transparent;
+}
+
+/* Animations au défilement */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Barre de défilement personnalisée */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #0B0B0E;
+}
+::-webkit-scrollbar-thumb {
+    background: #FF4D8D;
+    border: 2px solid #0B0B0E;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #D90429;
+}
